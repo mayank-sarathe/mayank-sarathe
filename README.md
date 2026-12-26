@@ -5,6 +5,7 @@ Software developer building Android, Linux and embedded projects. I like tools t
 - 🎓 MCA student in the joint degree programme of **IIT Patna** and **IIIT Ranchi**
 - 💼 Software Development Engineer at **Shreeji i-Tech**
 - 🧭 Advisor, Student Technical Council, IIT Patna
+- 🩸 Founder, [eRaktSetu](https://eRaktSetu.org), a blood donation and coordination platform
 - 📍 India
 
 ## What I'm building
