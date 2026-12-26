@@ -62,13 +62,13 @@ The MCA joint degree of <b>IIT Patna</b> and <b>IIIT Ranchi</b>. I also serve as
 <details>
 <summary><b>💼 Where I work</b></summary>
 <br>
-Software Development Engineer at <b>Shreeji i-Tech</b>.
+Freelance Software Development Engineer (part-time) at <b>Shreeji i-Tech</b>.
 </details>
 
 <details>
 <summary><b>🩸 Why eRaktSetu exists</b></summary>
 <br>
-It began in 2019 as a WhatsApp community connecting blood donors with patients. I'm building it into a platform that connects donors, patients, hospitals, blood banks and NGOs. <a href="https://eRaktSetu.org">Visit eRaktSetu →</a>
+It began in 2019 as a WhatsApp community connecting blood donors with patients. I built eRaktSetu to connect donors, patients, hospitals, blood banks and NGOs; it is in testing before release. <a href="https://eRaktSetu.org">Visit eRaktSetu →</a>
 </details>
 
 <details>
