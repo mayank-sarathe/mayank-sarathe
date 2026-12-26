@@ -5,7 +5,7 @@
 
 <p align="center">
 <a href="https://www.linkedin.com/in/mayank-sarathe"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn"></a>
-<a href="https://discord.gg/jEbw6UYEkN"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
+<a href="https://discord.gg/8YBNjNqHh2"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord"></a>
 <a href="https://www.instagram.com/dynamic_mack"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"></a>
 <a href="https://eRaktSetu.org"><img src="https://img.shields.io/badge/eRaktSetu-C62828?style=for-the-badge" alt="eRaktSetu"></a>
 </p>
@@ -92,4 +92,4 @@ It began in 2019 as a WhatsApp community connecting blood donors with patients. 
 
 ## 💬 Say hello
 
-Tried one of my apps? **[Join the Discord](https://discord.gg/jEbw6UYEkN)** to report a bug, ask for a feature or show your setup. A ⭐ on a project you like helps others find it.
+Tried one of my apps? **[Join the Discord](https://discord.gg/8YBNjNqHh2)** to report a bug, ask for a feature or show your setup. A ⭐ on a project you like helps others find it.
