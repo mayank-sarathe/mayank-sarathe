@@ -14,7 +14,11 @@
 <a href="https://razorpay.me/@imayanksarathe"><img src="assets/badges/razorpay.svg" alt="Support through Razorpay, by UPI or card in India"></a>
 </p>
 
-[Projects](#projects) · [Toolbox](#toolbox) · [About](#about) · [Support](#support)
+<p>
+<a href="#projects"><img src="assets/badges/link-projects.svg" alt="Projects"></a>
+<a href="#toolbox"><img src="assets/badges/link-toolbox.svg" alt="Toolbox"></a>
+<a href="#about"><img src="assets/badges/link-about.svg" alt="About"></a>
+</p>
 
 <a name="projects"></a>
 <h2><picture>
