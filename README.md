@@ -35,10 +35,10 @@ A desktop for Android 11 and newer, with macOS, Windows and ChromeOS style layou
 
 ### 02 &nbsp;Mack Web Browser
 
-<a href="https://github.com/mayank-sarathe/Mack-Web-Browser"><picture>
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mayank-sarathe/Mack-Web-Browser/main/docs/screenshots/v202-redesign-classic-dark.png">
   <img src="https://raw.githubusercontent.com/mayank-sarathe/Mack-Web-Browser/main/docs/screenshots/v202-redesign-classic-light.png" alt="Mack Web Browser start page with tab strip" width="100%">
-</picture></a>
+</picture>
 
 A desktop-style browser for Android, with a tab strip, split view and ad blocking. It runs on Android System WebView, so it has no extensions.
 
@@ -48,10 +48,10 @@ A desktop-style browser for Android, with a tab strip, split view and ad blockin
 
 ### 03 &nbsp;Vantage
 
-<a href="https://github.com/mayank-sarathe/vantage-monitor"><picture>
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mayank-sarathe/vantage-monitor/main/docs/screenshots/overview-dark.png">
   <img src="https://raw.githubusercontent.com/mayank-sarathe/vantage-monitor/main/docs/screenshots/overview-light.png" alt="Vantage overview window on Linux" width="100%">
-</picture></a>
+</picture>
 
 A Linux app that shows dev servers, containers, ports and services in one window. Written with the help of an AI coding assistant.
 
