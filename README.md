@@ -1,6 +1,6 @@
 <picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/banner-mobile-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/banner-mobile-light.svg">
+  <source media="(max-width: 1011px) and (prefers-color-scheme: dark)" srcset="assets/banner-mobile-dark.svg">
+  <source media="(max-width: 1011px)" srcset="assets/banner-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
   <img src="assets/banner-light.svg" alt="Mayank Sarathe, software developer working on Android, Linux and embedded systems. Based in Jabalpur, India. MCA joint degree in progress. Building eRaktSetu, now in testing." width="100%">
 </picture>
@@ -12,16 +12,15 @@
 <a href="https://discord.gg/8YBNjNqHh2"><img src="assets/badges/discord.svg" alt="Discord"></a>
 </p>
 
-[Projects](#01-projects) · [Toolbox](#02-toolbox) · [About](#03-about) · [Support](#04-support)
+[Projects](#projects) · [Toolbox](#toolbox) · [About](#about) · [Support](#support)
 
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/sec-projects-mobile-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/sec-projects-mobile-light.svg">
+<a name="projects"></a>
+<h2><picture>
+  <source media="(max-width: 1011px) and (prefers-color-scheme: dark)" srcset="assets/sec-projects-mobile-dark.svg">
+  <source media="(max-width: 1011px)" srcset="assets/sec-projects-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/sec-projects-dark.svg">
   <img src="assets/sec-projects-light.svg" alt="01 Projects: Four things I have built." width="100%">
-</picture>
-
-## 01. Projects
+</picture></h2>
 
 ### 01 &nbsp;MackDex
 
@@ -31,7 +30,7 @@ A desktop for Android 11 and newer, with macOS, Windows and ChromeOS style layou
 
 <sub>Kotlin · Android · GPL-3.0</sub>
 
-**[Repo](https://github.com/mayank-sarathe/MackDex) · [Release](https://github.com/mayank-sarathe/MackDex/releases/latest) · [Docs](https://github.com/mayank-sarathe/MackDex/blob/main/docs/INSTALL.md)**
+**[Repo](https://github.com/mayank-sarathe/MackDex) · [Release](https://github.com/mayank-sarathe/MackDex/releases/latest) · [Install](https://github.com/mayank-sarathe/MackDex/blob/main/docs/INSTALL.md)**
 
 ### 02 &nbsp;Mack Web Browser
 
@@ -61,7 +60,7 @@ A Linux app that shows dev servers, containers, ports and services in one window
 
 ### 04 &nbsp;VisionPath
 
-<a href="https://github.com/mayank-sarathe/VisionPath-Showcase"><img src="https://raw.githubusercontent.com/mayank-sarathe/VisionPath-Showcase/main/02_docs/readme/hero.webp" alt="VisionPath smart white cane prototype and phone app" width="100%"></a>
+<a href="https://github.com/mayank-sarathe/VisionPath-Showcase"><img src="https://raw.githubusercontent.com/mayank-sarathe/VisionPath-Showcase/main/02_docs/readme/hero.webp" alt="VisionPath concept cane, not built yet, beside screenshots of the prototype phone app" width="100%"></a>
 
 A smart white cane prototype with a phone app, my MCA minor project. Not tested with blind users; it does not replace a white cane.
 
@@ -69,44 +68,40 @@ A smart white cane prototype with a phone app, my MCA minor project. Not tested 
 
 **[Showcase](https://github.com/mayank-sarathe/VisionPath-Showcase)**
 
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/sec-toolbox-mobile-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/sec-toolbox-mobile-light.svg">
+<a name="toolbox"></a>
+<h2><picture>
+  <source media="(max-width: 1011px) and (prefers-color-scheme: dark)" srcset="assets/sec-toolbox-mobile-dark.svg">
+  <source media="(max-width: 1011px)" srcset="assets/sec-toolbox-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/sec-toolbox-dark.svg">
   <img src="assets/sec-toolbox-light.svg" alt="02 Toolbox: What I build with." width="100%">
-</picture>
-
-## 02. Toolbox
+</picture></h2>
 
 <table>
 <tr>
 <td width="26%" valign="top"><b>Mobile</b><br><sub>Phone and tablet apps</sub></td>
-<td valign="top"><img src="assets/badges/kotlin.svg" alt="Kotlin" height="22"> <img src="assets/badges/react-native.svg" alt="React Native" height="22"> <img src="assets/badges/android.svg" alt="Android" height="22"></td>
+<td valign="top"><img src="assets/badges/kotlin.svg" alt="Kotlin"> <img src="assets/badges/react-native.svg" alt="React Native"> <img src="assets/badges/android.svg" alt="Android"></td>
 </tr>
 <tr>
 <td width="26%" valign="top"><b>Systems</b><br><sub>Native desktop tools</sub></td>
-<td valign="top"><img src="assets/badges/rust.svg" alt="Rust" height="22"> <img src="assets/badges/linux.svg" alt="Linux" height="22"> <img src="assets/badges/gtk4.svg" alt="GTK4" height="22"></td>
+<td valign="top"><img src="assets/badges/rust.svg" alt="Rust"> <img src="assets/badges/linux.svg" alt="Linux"> <img src="assets/badges/gtk4.svg" alt="GTK4"></td>
 </tr>
 <tr>
 <td width="26%" valign="top"><b>Web</b><br><sub>Sites and services</sub></td>
-<td valign="top"><img src="assets/badges/typescript.svg" alt="TypeScript" height="22"> <img src="assets/badges/javascript.svg" alt="JavaScript" height="22"> <img src="assets/badges/react.svg" alt="React" height="22"> <img src="assets/badges/nodejs.svg" alt="Node.js" height="22"></td>
+<td valign="top"><img src="assets/badges/typescript.svg" alt="TypeScript"> <img src="assets/badges/javascript.svg" alt="JavaScript"> <img src="assets/badges/react.svg" alt="React"> <img src="assets/badges/nodejs.svg" alt="Node.js"></td>
 </tr>
 <tr>
 <td width="26%" valign="top"><b>Hardware</b><br><sub>Sensors and firmware</sub></td>
-<td valign="top"><img src="assets/badges/esp32.svg" alt="ESP32" height="22"> <img src="assets/badges/cpp.svg" alt="C++" height="22"> <img src="assets/badges/python.svg" alt="Python" height="22"></td>
+<td valign="top"><img src="assets/badges/esp32.svg" alt="ESP32"> <img src="assets/badges/cpp.svg" alt="C++"> <img src="assets/badges/python.svg" alt="Python"></td>
 </tr>
 </table>
 
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/sec-about-mobile-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/sec-about-mobile-light.svg">
+<a name="about"></a>
+<h2><picture>
+  <source media="(max-width: 1011px) and (prefers-color-scheme: dark)" srcset="assets/sec-about-mobile-dark.svg">
+  <source media="(max-width: 1011px)" srcset="assets/sec-about-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/sec-about-dark.svg">
   <img src="assets/sec-about-light.svg" alt="03 About: Who is behind the work." width="100%">
-</picture>
-
-## 03. About
-
-I build Android apps, Linux tools and a smart cane prototype.
+</picture></h2>
 
 <table>
 <tr>
@@ -127,14 +122,13 @@ I build Android apps, Linux tools and a smart cane prototype.
 </tr>
 </table>
 
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/sec-support-mobile-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/sec-support-mobile-light.svg">
+<a name="support"></a>
+<h2><picture>
+  <source media="(max-width: 1011px) and (prefers-color-scheme: dark)" srcset="assets/sec-support-mobile-dark.svg">
+  <source media="(max-width: 1011px)" srcset="assets/sec-support-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/sec-support-dark.svg">
   <img src="assets/sec-support-light.svg" alt="04 Support: Keep the releases coming." width="100%">
-</picture>
-
-## 04. Support
+</picture></h2>
 
 Support is optional and unlocks nothing. It helps maintain:
 
@@ -159,3 +153,5 @@ Support is optional and unlocks nothing. It helps maintain:
 </p>
 
 Found a bug or want a feature? Open an issue on the project, or ask on Discord.
+
+<sub>The Android robot is reproduced or modified from work created and shared by Google and used according to terms described in the Creative Commons 3.0 Attribution License. Other logos are trademarks of their respective owners.</sub>
