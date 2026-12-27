@@ -10,6 +10,8 @@
 <a href="https://x.com/iMayankSingha"><img src="assets/badges/x.svg" alt="X"></a>
 <a href="https://www.instagram.com/dynamic_mack"><img src="assets/badges/instagram.svg" alt="Instagram"></a>
 <a href="https://discord.gg/8YBNjNqHh2"><img src="assets/badges/discord.svg" alt="Discord"></a>
+<a href="https://github.com/sponsors/mayank-sarathe"><img src="assets/badges/sponsor.svg" alt="Sponsor on GitHub"></a>
+<a href="https://razorpay.me/@imayanksarathe"><img src="assets/badges/razorpay.svg" alt="Support through Razorpay, by UPI or card in India"></a>
 </p>
 
 [Projects](#projects) · [Toolbox](#toolbox) · [About](#about) · [Support](#support)
@@ -30,7 +32,11 @@ A desktop for Android 11 and newer, with macOS, Windows and ChromeOS style layou
 
 <sub>Kotlin · Android · GPL-3.0</sub>
 
-**[Repo](https://github.com/mayank-sarathe/MackDex) · [Release](https://github.com/mayank-sarathe/MackDex/releases/latest) · [Install](https://github.com/mayank-sarathe/MackDex/blob/main/docs/INSTALL.md)**
+<p>
+<a href="https://github.com/mayank-sarathe/MackDex"><img src="assets/badges/link-repo.svg" alt="Repo"></a>
+<a href="https://github.com/mayank-sarathe/MackDex/releases/latest"><img src="assets/badges/link-release.svg" alt="Release"></a>
+<a href="https://github.com/mayank-sarathe/MackDex/blob/main/docs/INSTALL.md"><img src="assets/badges/link-install.svg" alt="Install"></a>
+</p>
 
 ### 02 &nbsp;Mack Web Browser
 
@@ -43,7 +49,12 @@ A desktop-style browser for Android, with a tab strip, split view and ad blockin
 
 <sub>Kotlin · Rust · GPL-3.0</sub>
 
-**[Repo](https://github.com/mayank-sarathe/Mack-Web-Browser) · [Release](https://github.com/mayank-sarathe/Mack-Web-Browser/releases/latest) · [Privacy](https://github.com/mayank-sarathe/Mack-Web-Browser/blob/main/PRIVACY.md)**
+<p>
+<a href="https://github.com/mayank-sarathe/Mack-Web-Browser"><img src="assets/badges/link-repo.svg" alt="Repo"></a>
+<a href="https://github.com/mayank-sarathe/Mack-Web-Browser/releases/latest"><img src="assets/badges/link-release.svg" alt="Release"></a>
+<a href="https://github.com/mayank-sarathe/Mack-Web-Browser#install"><img src="assets/badges/link-install.svg" alt="Install"></a>
+<a href="https://github.com/mayank-sarathe/Mack-Web-Browser/blob/main/PRIVACY.md"><img src="assets/badges/link-privacy.svg" alt="Privacy"></a>
+</p>
 
 ### 03 &nbsp;Vantage
 
@@ -56,7 +67,12 @@ A Linux app that shows dev servers, containers, ports and services in one window
 
 <sub>Rust · GTK4 · GPL-3.0</sub>
 
-**[Repo](https://github.com/mayank-sarathe/vantage-monitor) · [Release](https://github.com/mayank-sarathe/vantage-monitor/releases/latest) · [Architecture](https://github.com/mayank-sarathe/vantage-monitor/blob/main/docs/ARCHITECTURE.md) · [Install](https://mayank-sarathe.github.io/vantage-monitor/)**
+<p>
+<a href="https://github.com/mayank-sarathe/vantage-monitor"><img src="assets/badges/link-repo.svg" alt="Repo"></a>
+<a href="https://github.com/mayank-sarathe/vantage-monitor/releases/latest"><img src="assets/badges/link-release.svg" alt="Release"></a>
+<a href="https://github.com/mayank-sarathe/vantage-monitor/blob/main/docs/ARCHITECTURE.md"><img src="assets/badges/link-architecture.svg" alt="Architecture"></a>
+<a href="https://mayank-sarathe.github.io/vantage-monitor/"><img src="assets/badges/link-install.svg" alt="Install"></a>
+</p>
 
 ### 04 &nbsp;VisionPath
 
@@ -66,7 +82,9 @@ A smart white cane prototype with a phone app, my MCA minor project. Not tested 
 
 <sub>ESP32 · C++ · React Native</sub>
 
-**[Showcase](https://github.com/mayank-sarathe/VisionPath-Showcase)**
+<p>
+<a href="https://github.com/mayank-sarathe/VisionPath-Showcase"><img src="assets/badges/link-showcase.svg" alt="Showcase"></a>
+</p>
 
 <a name="toolbox"></a>
 <h2><picture>
