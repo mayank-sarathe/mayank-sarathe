@@ -5,7 +5,14 @@
   <img src="assets/banner-light.svg" alt="Mayank Sarathe, software developer working on Android, Linux and embedded systems. Based in Jabalpur, India. MCA joint degree in progress. Building eRaktSetu, now in testing." width="100%">
 </picture>
 
-[Projects](#01-projects) · [Toolbox](#02-toolbox) · [About](#03-about) · [Support](#04-support) · [Contact](#05-contact)
+<p>
+<a href="https://www.linkedin.com/in/mayank-sarathe"><img src="assets/badges/linkedin.svg" alt="LinkedIn"></a>
+<a href="https://x.com/iMayankSingha"><img src="assets/badges/x.svg" alt="X"></a>
+<a href="https://www.instagram.com/dynamic_mack"><img src="assets/badges/instagram.svg" alt="Instagram"></a>
+<a href="https://discord.gg/8YBNjNqHh2"><img src="assets/badges/discord.svg" alt="Discord"></a>
+</p>
+
+[Projects](#01-projects) · [Toolbox](#02-toolbox) · [About](#03-about) · [Support](#04-support)
 
 <picture>
   <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/sec-projects-mobile-dark.svg">
@@ -50,7 +57,7 @@ A Linux app that shows dev servers, containers, ports and services in one window
 
 <sub>Rust · GTK4 · GPL-3.0</sub>
 
-**[Repo](https://github.com/mayank-sarathe/vantage-monitor) · [Release](https://github.com/mayank-sarathe/vantage-monitor/releases/latest) · [Architecture](https://github.com/mayank-sarathe/vantage-monitor/blob/main/docs/ARCHITECTURE.md)**
+**[Repo](https://github.com/mayank-sarathe/vantage-monitor) · [Release](https://github.com/mayank-sarathe/vantage-monitor/releases/latest) · [Architecture](https://github.com/mayank-sarathe/vantage-monitor/blob/main/docs/ARCHITECTURE.md) · [Install](https://mayank-sarathe.github.io/vantage-monitor/)**
 
 ### 04 &nbsp;VisionPath
 
@@ -74,19 +81,19 @@ A smart white cane prototype with a phone app, my MCA minor project. Not tested 
 <table>
 <tr>
 <td width="26%" valign="top"><b>Mobile</b><br><sub>Phone and tablet apps</sub></td>
-<td valign="top"><img src="https://img.shields.io/badge/Kotlin-30363d?style=flat-square&logo=kotlin&logoColor=white" alt="Kotlin"> <img src="https://img.shields.io/badge/React_Native-30363d?style=flat-square&logo=react&logoColor=white" alt="React Native"> <img src="https://img.shields.io/badge/Android-30363d?style=flat-square&logo=android&logoColor=white" alt="Android"></td>
+<td valign="top"><img src="assets/badges/kotlin.svg" alt="Kotlin" height="22"> <img src="assets/badges/react-native.svg" alt="React Native" height="22"> <img src="assets/badges/android.svg" alt="Android" height="22"></td>
 </tr>
 <tr>
 <td width="26%" valign="top"><b>Systems</b><br><sub>Native desktop tools</sub></td>
-<td valign="top"><img src="https://img.shields.io/badge/Rust-30363d?style=flat-square&logo=rust&logoColor=white" alt="Rust"> <img src="https://img.shields.io/badge/Linux-30363d?style=flat-square&logo=linux&logoColor=white" alt="Linux"> <img src="https://img.shields.io/badge/GTK4-30363d?style=flat-square&logo=gtk&logoColor=white" alt="GTK4"></td>
+<td valign="top"><img src="assets/badges/rust.svg" alt="Rust" height="22"> <img src="assets/badges/linux.svg" alt="Linux" height="22"> <img src="assets/badges/gtk4.svg" alt="GTK4" height="22"></td>
 </tr>
 <tr>
 <td width="26%" valign="top"><b>Web</b><br><sub>Sites and services</sub></td>
-<td valign="top"><img src="https://img.shields.io/badge/TypeScript-30363d?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"> <img src="https://img.shields.io/badge/JavaScript-30363d?style=flat-square&logo=javascript&logoColor=white" alt="JavaScript"> <img src="https://img.shields.io/badge/React-30363d?style=flat-square&logo=react&logoColor=white" alt="React"> <img src="https://img.shields.io/badge/Node.js-30363d?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"></td>
+<td valign="top"><img src="assets/badges/typescript.svg" alt="TypeScript" height="22"> <img src="assets/badges/javascript.svg" alt="JavaScript" height="22"> <img src="assets/badges/react.svg" alt="React" height="22"> <img src="assets/badges/nodejs.svg" alt="Node.js" height="22"></td>
 </tr>
 <tr>
 <td width="26%" valign="top"><b>Hardware</b><br><sub>Sensors and firmware</sub></td>
-<td valign="top"><img src="https://img.shields.io/badge/ESP32-30363d?style=flat-square&logo=espressif&logoColor=white" alt="ESP32"> <img src="https://img.shields.io/badge/C%2B%2B-30363d?style=flat-square&logo=cplusplus&logoColor=white" alt="C++"> <img src="https://img.shields.io/badge/Python-30363d?style=flat-square&logo=python&logoColor=white" alt="Python"></td>
+<td valign="top"><img src="assets/badges/esp32.svg" alt="ESP32" height="22"> <img src="assets/badges/cpp.svg" alt="C++" height="22"> <img src="assets/badges/python.svg" alt="Python" height="22"></td>
 </tr>
 </table>
 
@@ -147,24 +154,8 @@ Support is optional and unlocks nothing. It helps maintain:
 </table>
 
 <p>
-<a href="https://github.com/sponsors/mayank-sarathe"><img src="https://img.shields.io/static/v1?style=for-the-badge&label=SPONSOR&message=ON+GITHUB&color=EA4AAA&logo=githubsponsors&logoColor=white" alt="Sponsor on GitHub"></a>
-<a href="https://razorpay.me/@imayanksarathe"><img src="https://img.shields.io/static/v1?style=for-the-badge&label=SUPPORT&message=UPI+%2F+CARD&color=0C7AE2&logo=razorpay&logoColor=white" alt="Support through Razorpay, by UPI or card in India"></a>
-</p>
-
-<picture>
-  <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/sec-contact-mobile-dark.svg">
-  <source media="(max-width: 600px)" srcset="assets/sec-contact-mobile-light.svg">
-  <source media="(prefers-color-scheme: dark)" srcset="assets/sec-contact-dark.svg">
-  <img src="assets/sec-contact-light.svg" alt="05 Contact: Where to find me." width="100%">
-</picture>
-
-## 05. Contact
-
-<p>
-<a href="https://www.linkedin.com/in/mayank-sarathe"><img src="https://img.shields.io/static/v1?style=for-the-badge&label=LINKEDIN&message=CONNECT&color=0A66C2&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0id2hpdGUiPjxwYXRoIGQ9Ik0yMC40NDcgMjAuNDUyaC0zLjU1NHYtNS41NjljMC0xLjMyOC0uMDI3LTMuMDM3LTEuODUyLTMuMDM3LTEuODUzIDAtMi4xMzYgMS40NDUtMi4xMzYgMi45Mzl2NS42NjdIOS4zNTFWOWgzLjQxNHYxLjU2MWguMDQ2Yy40NzctLjkgMS42MzctMS44NSAzLjM3LTEuODUgMy42MDEgMCA0LjI2NyAyLjM3IDQuMjY3IDUuNDU1djYuMjg2ek01LjMzNyA3LjQzM2MtMS4xNDQgMC0yLjA2My0uOTI2LTIuMDYzLTIuMDY1IDAtMS4xMzguOTItMi4wNjMgMi4wNjMtMi4wNjMgMS4xNCAwIDIuMDY0LjkyNSAyLjA2NCAyLjA2MyAwIDEuMTM5LS45MjUgMi4wNjUtMi4wNjQgMi4wNjV6bTEuNzgyIDEzLjAxOUgzLjU1NVY5aDMuNTY0djExLjQ1MnpNMjIuMjI1IDBIMS43NzFDLjc5MiAwIDAgLjc3NCAwIDEuNzI5djIwLjU0MkMwIDIzLjIyNy43OTIgMjQgMS43NzEgMjRoMjAuNDUxQzIzLjIgMjQgMjQgMjMuMjI3IDI0IDIyLjI3MVYxLjcyOUMyNCAuNzc0IDIzLjIgMCAyMi4yMjIgMGguMDAzeiIvPjwvc3ZnPg%3D%3D" alt="LinkedIn"></a>
-<a href="https://x.com/iMayankSingha"><img src="https://img.shields.io/static/v1?style=for-the-badge&label=X&message=FOLLOW&color=24292f&logo=x&logoColor=white" alt="X"></a>
-<a href="https://www.instagram.com/dynamic_mack"><img src="https://img.shields.io/static/v1?style=for-the-badge&label=INSTAGRAM&message=FOLLOW&color=E4405F&logo=instagram&logoColor=white" alt="Instagram"></a>
-<a href="https://discord.gg/8YBNjNqHh2"><img src="https://img.shields.io/static/v1?style=for-the-badge&label=DISCORD&message=JOIN&color=5865F2&logo=discord&logoColor=white" alt="Discord"></a>
+<a href="https://github.com/sponsors/mayank-sarathe"><img src="assets/badges/sponsor.svg" alt="Sponsor on GitHub"></a>
+<a href="https://razorpay.me/@imayanksarathe"><img src="assets/badges/razorpay.svg" alt="Support through Razorpay, by UPI or card in India"></a>
 </p>
 
 Found a bug or want a feature? Open an issue on the project, or ask on Discord.
